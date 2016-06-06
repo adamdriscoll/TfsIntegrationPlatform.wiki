@@ -17,3 +17,7 @@ To add a new field go to the Process tab, then click Work Item Types and select 
 For every work item type, add a new field and select the existing field you created in the previous step. 
 
 ![](https://raw.githubusercontent.com/adamdriscoll/TfsIntegrationPlatform/master/docs/UseExistingField.PNG)
+
+After the integration tool runs, the field should be populated with the source system's WI ID. 
+
+![](https://raw.githubusercontent.com/adamdriscoll/TfsIntegrationPlatform/master/docs/WIDetails.PNG)
